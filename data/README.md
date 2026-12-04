@@ -1,6 +1,6 @@
 # data/
 
-Thư mục này **không chứa clip**. `.gitignore` chặn mọi file trong `data/` (trừ file này) và mọi file video.
+Thư mục này **không chứa clip trong Git**. `.gitignore` chặn các tệp trong `data/`, ngoại trừ README này và danh sách mã clip `pool.txt`. Các tệp video cũng được bỏ qua.
 
 ## Clip của buổi lab
 
