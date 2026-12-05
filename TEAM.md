@@ -1,6 +1,6 @@
 # Nhóm Day 20
 
-- Cấp độ (L2/L3): …
+- Cấp độ: L2
 - Hình thức: nhóm
 - Mã nhóm Coach cấp: teamXYZ
 - Dữ liệu phân clip: [Pool chính thức](data/pool.txt) gồm 30 mã từ cột `clip_id` của CSV Coach cấp. Xem [bảng phân công theo phiên](submission/session.md) và [siêu dữ liệu 7 clip bắt buộc](submission/clip_metadata.csv).

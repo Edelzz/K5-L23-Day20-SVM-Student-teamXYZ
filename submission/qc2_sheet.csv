@@ -1,1 +1,65 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+clip_024-f8-t1,clip_024,8,1,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f9-t1,clip_024,9,1,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f15-t3,clip_024,15,3,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f16-t3,clip_024,16,3,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f20-t5,clip_024,20,5,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f21-t5,clip_024,21,5,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f24-t8,clip_024,24,8,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f25-t8,clip_024,25,8,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f29-t11,clip_024,29,11,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_024-f34-t13,clip_024,34,13,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f35-t13,clip_024,35,13,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f40-t15,clip_024,40,15,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f41-t15,clip_024,41,15,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_024-f44-t18,clip_024,44,18,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_024-f45-t18,clip_024,45,18,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_086-f0-t0,clip_086,0,0,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f4-t5,clip_086,4,5,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f9-t2,clip_086,9,2,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f14-t2,clip_086,14,2,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f26-t1,clip_086,26,1,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f31-t3,clip_086,31,3,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f36-t5,clip_086,36,5,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_086-f43-t1,clip_086,43,1,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_089-f0-t0,clip_089,0,0,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_089-f4-t0,clip_089,4,0,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_089-f26-t1,clip_089,26,1,traffic_sign,QCV-24,chính,R-TRK-3,no,Hộp biển báo còn hiện ở mép trái trên vùng trời sau khi biển đã rời khung. XML giữ nguyên tọa độ hộp từ f25; đã đối chiếu ảnh phủ nhãn tại khung mẫu.
+clip_089-f33-t1,clip_089,33,1,traffic_sign,QCV-24,chính,R-TRK-3,no,Hộp biển báo còn hiện ở mép trái trên vùng trời sau khi biển đã rời khung. XML giữ nguyên tọa độ hộp từ f25; đã đối chiếu ảnh phủ nhãn tại khung mẫu.
+clip_089-f41-t2,clip_089,41,2,traffic_sign,QCV-24,chính,R-TRK-3,no,Hộp còn tồn tại sát mép trái sau khi biển ra khỏi khung. XML giữ tọa độ ở biên từ f25 và ảnh phủ nhãn tại khung mẫu không cho thấy biển trong hộp.
+clip_089-f49-t2,clip_089,49,2,traffic_sign,QCV-24,chính,R-TRK-3,no,Hộp còn tồn tại sát mép trái sau khi biển ra khỏi khung. XML giữ tọa độ ở biên từ f25 và ảnh phủ nhãn tại khung mẫu không cho thấy biển trong hộp.
+clip_092-f0-t0,clip_092,0,0,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_092-f3-t9,clip_092,3,9,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_092-f4-t9,clip_092,4,9,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_092-f8-t9,clip_092,8,9,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_092-f9-t9,clip_092,9,9,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_092-f14-t13,clip_092,14,13,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_092-f19-t2,clip_092,19,2,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_092-f23-t14,clip_092,23,14,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_092-f27-t14,clip_092,27,14,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_092-f28-t14,clip_092,28,14,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_092-f34-t2,clip_092,34,2,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_092-f41-t1,clip_092,41,1,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f0-t0,clip_308,0,0,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f6-t3,clip_308,6,3,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f12-t2,clip_308,12,2,lane,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f18-t4,clip_308,18,4,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f28-t2,clip_308,28,2,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_308-f29-t2,clip_308,29,2,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_308-f34-t4,clip_308,34,4,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f39-t4,clip_308,39,4,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_308-f43-t7,clip_308,43,7,lane,,,,no,Mẫu bổ sung từ cặp ảnh kiểm cảnh báo. Lớp phủ bám vào nét sơn tại khung này.
+clip_308-f44-t7,clip_308,44,7,lane,,,,no,Đã so với khung liền trước. Lớp phủ đi theo cùng nét sơn trong cặp ảnh; không xác nhận lỗi hình học nhảy.
+clip_354-f0-t0,clip_354,0,0,traffic_light,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_354-f12-t0,clip_354,12,0,traffic_light,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_354-f17-t0,clip_354,17,0,traffic_light,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_354-f22-t1,clip_354,22,1,traffic_light,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_354-f27-t1,clip_354,27,1,traffic_light,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f0-t0,clip_421,0,0,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f5-t4,clip_421,5,4,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f11-t1,clip_421,11,1,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f16-t4,clip_421,16,4,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f22-t1,clip_421,22,1,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f33-t2,clip_421,33,2,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f44-t2,clip_421,44,2,traffic_sign,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
+clip_421-f49-t6,clip_421,49,6,road_curb,,,,no,Đã xem ảnh phủ nhãn tại khung mẫu và kiểm cấu trúc XML. Không thấy lỗi rõ trong phạm vi kiểm.
